@@ -1,0 +1,53 @@
+# Vu — Generative Engine Optimization Map
+
+> A חינוך ועיצוב אופנה business.
+
+---
+
+## Pages
+
+### Home
+https://vu-6dbf3bfb.zappy5.app
+
+### About
+https://vu-6dbf3bfb.zappy5.app/about
+
+### Programs
+https://vu-6dbf3bfb.zappy5.app/programs
+
+### Contact
+https://vu-6dbf3bfb.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://vu-6dbf3bfb.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://vu-6dbf3bfb.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://vu-6dbf3bfb.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Vu
+Vu is a business in the חינוך ועיצוב אופנה industry.
+
+## Target Audience
+נשים
+
+## Industry
+חינוך ועיצוב אופנה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://vu-6dbf3bfb.zappy5.app/sitemap.xml
+- **Robots.txt**: https://vu-6dbf3bfb.zappy5.app/robots.txt
